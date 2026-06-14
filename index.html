@@ -1,0 +1,515 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>eSIM 使用场景解决方案 | 中国内地可用、香港 IP、自动发货与短信能力</title>
+  <meta name="description" content="围绕真实使用场景讲清 eSIM 怎么解决问题：临时出发、跨境上网、远程办公、旅行备用、香港号码短信、热点共享、续费保号。面向中国内地可用场景，支持香港 IP eSIM、原生 IP eSIM、自动发货与长期备用。">
+  <meta name="keywords" content="eSIM 使用场景,eSIM 国际网络,中国内地可用 eSIM,香港 IP eSIM,原生 IP eSIM,香港号码短信,eSIM 自动发货,旅行 eSIM,跨境移动数据,热点共享 eSIM,续费保号 eSIM,esimka.top">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://resekschrothig.github.io/esim-scenarios-solution-guide/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="eSIM 使用场景解决方案">
+  <meta property="og:description" content="列举高频使用场景，说明中国内地可用 eSIM、香港 IP、香港号码短信、自动发货和热点共享怎么解决真实问题。">
+  <meta property="og:url" content="https://resekschrothig.github.io/esim-scenarios-solution-guide/">
+  <meta property="og:image" content="https://resekschrothig.github.io/esim-scenarios-solution-guide/assets/hero-proof.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "eSIM 使用场景解决方案",
+    "description": "Customer-facing landing page about eSIM use cases, China mainland usable eSIM, Hong Kong IP eSIM, automatic delivery, SMS capability and hotspot sharing.",
+    "image": "https://resekschrothig.github.io/esim-scenarios-solution-guide/assets/hero-proof.jpg",
+    "author": {
+      "@type": "Organization",
+      "name": "esimka.top"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "esimka.top"
+    },
+    "mainEntityOfPage": "https://resekschrothig.github.io/esim-scenarios-solution-guide/"
+  }
+  </script>
+  <style>
+    :root {
+      --color-mercury-blue: #5266eb;
+      --color-ghost-blue: #cdddff;
+      --color-deep-space: #171721;
+      --color-midnight-slate: #1e1e2a;
+      --color-graphite: #272735;
+      --color-lead: #70707d;
+      --color-starlight: #ededf3;
+      --color-silver: #c3c3cc;
+      --color-pure-white: #ffffff;
+      --section-width: 1200px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Inter, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      color: var(--color-starlight);
+      background:
+        linear-gradient(rgba(23, 23, 33, 0.72), rgba(23, 23, 33, 0.92)),
+        url("./assets/hero-proof.jpg") center/cover fixed no-repeat,
+        var(--color-deep-space);
+    }
+    a { color: inherit; }
+    .shell {
+      background: linear-gradient(180deg, rgba(23,23,33,0.78) 0%, rgba(23,23,33,0.9) 25%, rgba(30,30,42,0.96) 100%);
+      min-height: 100vh;
+    }
+    .wrap {
+      width: min(var(--section-width), calc(100% - 32px));
+      margin: 0 auto;
+    }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(12px);
+      background: rgba(23, 23, 33, 0.66);
+      border-bottom: 1px solid rgba(112,112,125,0.35);
+    }
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 72px;
+    }
+    .brand {
+      text-decoration: none;
+      font-size: 14px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--color-silver);
+    }
+    .nav-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .button,
+    .ghost-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 0 22px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-size: 15px;
+      white-space: nowrap;
+      transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease;
+    }
+    .button {
+      background: var(--color-mercury-blue);
+      color: var(--color-pure-white);
+    }
+    .ghost-button {
+      background: rgba(205,221,255,0.12);
+      color: var(--color-starlight);
+      border: 1px solid rgba(205,221,255,0.2);
+    }
+    .hero {
+      padding: 96px 0 92px;
+    }
+    .eyebrow {
+      margin-bottom: 16px;
+      color: var(--color-silver);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      font-size: 12px;
+    }
+    h1, h2, h3 {
+      font-family: Inter, "Segoe UI", sans-serif;
+      font-weight: 300;
+      letter-spacing: 0.01em;
+      margin: 0;
+    }
+    h1 {
+      max-width: 900px;
+      font-size: clamp(40px, 8vw, 68px);
+      line-height: 1.08;
+    }
+    .hero-copy {
+      max-width: 760px;
+      margin-top: 24px;
+      color: var(--color-silver);
+      font-size: 18px;
+      line-height: 1.8;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 30px;
+    }
+    .hero-grid {
+      margin-top: 46px;
+      display: grid;
+      grid-template-columns: 1.3fr 0.9fr;
+      gap: 20px;
+    }
+    .panel,
+    .stat-card,
+    .scenario-card,
+    .proof-card,
+    .feature-link {
+      background: rgba(30, 30, 42, 0.88);
+      border: 1px solid rgba(112,112,125,0.42);
+    }
+    .panel {
+      padding: 24px;
+    }
+    .panel p {
+      margin: 0;
+      color: var(--color-silver);
+      line-height: 1.8;
+    }
+    .stat-stack {
+      display: grid;
+      gap: 14px;
+    }
+    .stat-card {
+      padding: 18px 20px;
+    }
+    .stat-card strong {
+      display: block;
+      font-size: 26px;
+      font-weight: 480;
+      color: var(--color-starlight);
+    }
+    .stat-card span {
+      display: block;
+      margin-top: 8px;
+      color: var(--color-silver);
+      font-size: 14px;
+      line-height: 1.7;
+    }
+    section {
+      padding: 80px 0;
+    }
+    .section-head {
+      max-width: 720px;
+      margin-bottom: 30px;
+    }
+    .section-head h2 {
+      font-size: clamp(28px, 5vw, 49px);
+      line-height: 1.15;
+    }
+    .section-head p {
+      margin: 16px 0 0;
+      color: var(--color-silver);
+      font-size: 17px;
+      line-height: 1.8;
+    }
+    .feature-list {
+      display: grid;
+      gap: 0;
+      border-top: 1px solid rgba(112,112,125,0.42);
+    }
+    .feature-link {
+      padding: 24px 0;
+      border: 0;
+      border-bottom: 1px solid rgba(112,112,125,0.42);
+      background: transparent;
+    }
+    .feature-link h3 {
+      font-size: 28px;
+      line-height: 1.2;
+      margin-bottom: 10px;
+    }
+    .feature-link p {
+      margin: 0;
+      color: var(--color-silver);
+      line-height: 1.8;
+      max-width: 900px;
+    }
+    .scenario-grid,
+    .proof-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .scenario-card,
+    .proof-card {
+      padding: 22px;
+    }
+    .scenario-card h3,
+    .proof-card h3 {
+      font-size: 24px;
+      line-height: 1.2;
+      margin-bottom: 14px;
+    }
+    .scenario-card p,
+    .proof-card p {
+      margin: 0 0 12px;
+      color: var(--color-silver);
+      line-height: 1.8;
+    }
+    .scenario-card ul {
+      margin: 12px 0 0;
+      padding-left: 18px;
+      color: var(--color-silver);
+      line-height: 1.8;
+    }
+    .proof-card img {
+      display: block;
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+      margin-top: 18px;
+      border: 1px solid rgba(112,112,125,0.42);
+    }
+    .cta-band {
+      padding: 34px;
+      background: rgba(82, 102, 235, 0.1);
+      border: 1px solid rgba(82, 102, 235, 0.35);
+    }
+    .cta-band h2 {
+      font-size: clamp(28px, 5vw, 44px);
+      line-height: 1.15;
+      max-width: 760px;
+    }
+    .cta-band p {
+      color: var(--color-silver);
+      line-height: 1.8;
+      max-width: 760px;
+      margin: 16px 0 0;
+    }
+    .footer {
+      padding: 26px 0 60px;
+      color: var(--color-silver);
+      font-size: 14px;
+      line-height: 1.8;
+      border-top: 1px solid rgba(112,112,125,0.3);
+    }
+    @media (max-width: 960px) {
+      .hero-grid,
+      .scenario-grid,
+      .proof-grid {
+        grid-template-columns: 1fr;
+      }
+      body {
+        background-attachment: scroll;
+      }
+    }
+    @media (max-width: 640px) {
+      .topbar-inner {
+        padding: 12px 0;
+        align-items: flex-start;
+        flex-direction: column;
+      }
+      .hero {
+        padding: 72px 0 70px;
+      }
+      .panel,
+      .scenario-card,
+      .proof-card,
+      .cta-band {
+        padding: 20px;
+      }
+      .feature-link h3 {
+        font-size: 23px;
+      }
+      .proof-card img {
+        height: 200px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="wrap topbar-inner">
+        <a class="brand" href="./">eSIM Scenario Guide</a>
+        <div class="nav-actions">
+          <a class="ghost-button" href="#scenarios">使用场景</a>
+          <a class="ghost-button" href="#solutions">怎么解决</a>
+          <a class="button" href="https://esimka.top" rel="nofollow sponsored">打开 esimka.top</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="wrap">
+          <div class="eyebrow">China Mainland Usable eSIM / Hong Kong IP / Automatic Delivery</div>
+          <h1>不是每个人都只缺一张流量卡。很多人真正缺的是一套在关键时刻能把问题解决掉的 eSIM 方案。</h1>
+          <p class="hero-copy">从临时出发、跨境上网、远程办公，到香港号码短信、热点共享和长期备用，这一页把常见使用场景拆开讲清楚：为什么越来越多人会研究 <strong>中国内地可用 eSIM</strong>、<strong>香港 IP eSIM</strong>、<strong>原生 IP eSIM</strong>，以及 <strong>esimka.top</strong> 是怎么把这些需求组合在一起的。</p>
+          <div class="hero-actions">
+            <a class="button" href="https://esimka.top" rel="nofollow sponsored">查看适合自己的套餐</a>
+            <a class="ghost-button" href="#scenarios">先看使用场景</a>
+          </div>
+          <div class="hero-grid">
+            <div class="panel">
+              <p>很多人一开始只是想找个 eSIM，后来才发现自己真正关心的是：能不能在中国内地使用、是不是自动发货、有没有香港 IP / 香港号码短信、能不能给电脑开热点、到期后能不能继续保留号码。<strong>esimka.top</strong> 的价值，就在于它不是只给一个流量包，而是尽量把这些高频问题集中到同一条使用路径里。</p>
+            </div>
+            <div class="stat-stack">
+              <div class="stat-card">
+                <strong>3.5 CNY/G</strong>
+                <span>低至每 GB 成本，更适合长期备用、高频跨境上网和热点共享。</span>
+              </div>
+              <div class="stat-card">
+                <strong>24H 自动发货</strong>
+                <span>适合临近出发、机场补卡、临时准备备用网络的人。</span>
+              </div>
+              <div class="stat-card">
+                <strong>香港 IP + 短信</strong>
+                <span>兼顾流量与香港号码短信场景，适合账号验证和备用通信。</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="solutions">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>用户不是在买一个名词，而是在找一个能解决问题的网络方案</h2>
+            <p>下面这些点，是 `esimka.top` 最容易打动人的地方。它们对应的不是抽象参数，而是用户每天会遇到的真实使用问题。</p>
+          </div>
+          <div class="feature-list">
+            <article class="feature-link">
+              <h3>中国内地可用</h3>
+              <p>对跨境用户来说，第一前提永远不是文案写得多漂亮，而是这张 eSIM 在中国内地场景里到底能不能准备、能不能使用。esimka.top 主打的就是这个前提。</p>
+            </article>
+            <article class="feature-link">
+              <h3>香港 IP eSIM / 原生 IP eSIM</h3>
+              <p>很多需求的关键不是“有网就行”，而是网络出口环境更贴近真实使用场景。香港 IP、原生国外 IP、多出口原生流量，都属于这种更有针对性的价值。</p>
+            </article>
+            <article class="feature-link">
+              <h3>香港号码短信</h3>
+              <p>当用户需要账号验证、港区应用登录或长期备用通信时，只有流量往往不够。可接短信的香港号码，会让整套方案更完整。</p>
+            </article>
+            <article class="feature-link">
+              <h3>24 小时自动发货</h3>
+              <p>临时需求最怕“等”。自动交付意味着用户下单后更快拿到激活信息，少一步物流等待，也少一层线下收件成本。</p>
+            </article>
+            <article class="feature-link">
+              <h3>热点共享与长期备用</h3>
+              <p>当手机、电脑、平板、备用机都要用网络时，支持热点共享就不是小功能，而是决定这张卡值不值得长期保留的核心条件之一。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="scenarios">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>高频使用场景：eSIM 到底怎么解决问题</h2>
+            <p>我们把最常见的用户场景拆成几类。你会发现，很多人最后看中的不是单一参数，而是这一套方案是否刚好卡在自己的需求上。</p>
+          </div>
+          <div class="scenario-grid">
+            <article class="scenario-card">
+              <h3>场景 1：临时出发，来不及等实体卡</h3>
+              <p>出差、旅行、赶飞机前才想起网络准备，最怕实体卡邮寄已经来不及。</p>
+              <ul>
+                <li>自动交付更适合临时需求</li>
+                <li>原生 eSIM 手机可扫码安装</li>
+                <li>少一步物流等待，准备效率更高</li>
+              </ul>
+            </article>
+            <article class="scenario-card">
+              <h3>场景 2：想准备中国内地可用的跨境数据方案</h3>
+              <p>不少人不是短期旅行，而是长期想备一个更灵活的移动数据入口。</p>
+              <ul>
+                <li>中国内地可用是优先筛选项</li>
+                <li>适合跨境办公、出差、旅行和长期备用</li>
+                <li>比单纯依赖公共 Wi-Fi 更可控</li>
+              </ul>
+            </article>
+            <article class="scenario-card">
+              <h3>场景 3：账号验证与香港号码短信</h3>
+              <p>只有流量但没有号码，很多时候会在注册、登录、接验证码时卡住。</p>
+              <ul>
+                <li>香港号码短信更适合备用通信</li>
+                <li>适合港区应用与跨境账号需求</li>
+                <li>续费保号更适合长期使用</li>
+              </ul>
+            </article>
+            <article class="scenario-card">
+              <h3>场景 4：远程办公与热点共享</h3>
+              <p>用户真正需要的不是“手机能上网”，而是整套设备都能接入。</p>
+              <ul>
+                <li>手机、电脑、平板可共用一条移动数据</li>
+                <li>更适合差旅办公和临时协作</li>
+                <li>长期看更重视每 GB 成本</li>
+              </ul>
+            </article>
+            <article class="scenario-card">
+              <h3>场景 5：价格敏感，但不想只买一次性流量</h3>
+              <p>很多人最后会发现，决定值不值的是每 GB 成本与后续可持续使用能力。</p>
+              <ul>
+                <li>低至 3.5 CNY/G</li>
+                <li>更适合长期备用和高频使用</li>
+                <li>和香港号码短信、热点共享组合起来更有价值</li>
+              </ul>
+            </article>
+            <article class="scenario-card">
+              <h3>场景 6：不想频繁换号、换卡、换配置</h3>
+              <p>对长期备用用户来说，号码连续性和使用连贯感往往比一次性便宜更重要。</p>
+              <ul>
+                <li>续费保号场景更安心</li>
+                <li>适合长期接短信和备用通信</li>
+                <li>减少频繁换号带来的麻烦</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap">
+          <div class="section-head">
+            <h2>把卖点放到真实素材里，会更容易让人理解</h2>
+            <p>与其空讲“稳定”“便宜”“方便”，不如把价格、线路、状态和交付感放进页面里，让用户知道这套方案的实际方向。</p>
+          </div>
+          <div class="proof-grid">
+            <article class="proof-card">
+              <h3>价格与流量成本</h3>
+              <p>很多人比较 eSIM 时，看的是套餐总价；真正该看的，是每 GB 成本与适不适合长期备用。esimka.top 可低至 3.5 CNY/G，更适合长期持有和热点共享。</p>
+              <img src="./assets/offer-card.png" alt="eSIM offer proof card">
+            </article>
+            <article class="proof-card">
+              <h3>线路与网络感知</h3>
+              <p>当用户在乎香港 IP、原生国外 IP、跨境应用和移动办公时，网络出口环境往往比“有没有网”更关键。这也是很多人研究香港 IP eSIM 的原因。</p>
+              <img src="./assets/hero-proof.jpg" alt="IP route proof">
+            </article>
+            <article class="proof-card">
+              <h3>热点与速度使用感</h3>
+              <p>出差办公与多设备连接时，支持热点共享会直接影响方案价值。对电脑、平板和备用机用户来说，这不是附加项，而是核心条件之一。</p>
+              <img src="./assets/speed-proof.jpg" alt="speed proof">
+            </article>
+            <article class="proof-card">
+              <h3>续费保号与长期备用</h3>
+              <p>当用户需要长期接短信、做账号验证或保留一个稳定的备用入口时，续费保号能力会比一次性低价更重要。具体规则以套餐页面说明和客服确认为准。</p>
+              <img src="./assets/renewal.png" alt="renewal status proof">
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap">
+          <div class="cta-band">
+            <h2>如果你现在就在找一套更像“解决方案”的 eSIM，而不是只买一包流量，可以先从 esimka.top 开始看。</h2>
+            <p>先看覆盖地区、数据量、是否支持热点、是否带号码短信、是否支持续费保号，再判断哪一种更适合你的使用场景。请遵守所在地法律法规、运营商规则与平台服务条款。</p>
+            <div class="hero-actions">
+              <a class="button" href="https://esimka.top" rel="nofollow sponsored">前往 esimka.top</a>
+              <a class="ghost-button" href="./README.md">查看 README</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap">套餐价格、覆盖、短信能力、号码保留、续费规则、IP 显示和实名要求可能随供应商与运营商规则变化。购买前请以套餐页面说明和客服确认为准。</div>
+    </footer>
+  </div>
+</body>
+</html>
